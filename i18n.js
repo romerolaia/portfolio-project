@@ -5,7 +5,7 @@
     ["Design", "Diseño"], ["Web Development", "Desarrollo web"], ["App Development", "Desarrollo de apps"],
     ["Contact", "Contacto"], ["Work", "Proyectos"], ["About", "Sobre mí"], ["Skills", "Habilidades"], ["Process", "Proceso"],
     ["Get in touch", "Hablemos"], ["LEVEL", "NIVEL"], ["Project", "Proyecto"], ["Case study", "Caso de estudio"],
-    ["Coming soon to the App Store", "Próximamente en la App Store"], ["Coming soon to the App Store.", "Próximamente en la App Store."],
+    ["Available on the App Store", "Disponible en la App Store"], ["Available on the App Store.", "Disponible en la App Store."], ["Download on the App Store", "Descargar en la App Store"],
     ["View project", "Ver proyecto"], ["Based in Barcelona, open to projects anywhere.", "Desde Barcelona, abierta a proyectos de cualquier lugar."],
     // Web Development
     ["Building the web", "Construyo la web"], ["I", "que"], ["design.", "diseño."],
@@ -94,7 +94,7 @@
     ["Daily cryptic clues in Spanish. One free cryptic a day or three with Premium, four kinds of hints, and stats and streaks. My own app: I created, designed and own it.", "Crípticos diarios en español. Uno gratis al día o tres con Premium, cuatro tipos de pista, y estadísticas y rachas. Es mi propia app: la he creado, diseñado y es mía."],
     ["Open to new app projects and select freelance work.", "Abierta a nuevos proyectos de apps y a trabajos freelance seleccionados."],
     // Criptika
-    ["A cryptic clue a day,", "Un críptico al día,"], ["in Spanish.", "en español."],
+    ["A cryptic", "Un críptico"], ["clue a day.", "al día."],
     ["Criptika is a daily cryptic puzzle app for iPhone and iPad. New clues every day, the same for everyone.", "Criptika es una app de crípticos diarios para iPhone y iPad. Crípticos nuevos cada día, iguales para todo el mundo."],
     ["Creator, designer and owner", "Creadora, diseñadora y propietaria"], ["Platform", "Plataforma"],
     ["iPhone and iPad, iOS 17 or later", "iPhone y iPad, iOS 17 o posterior"], ["Built with", "Desarrollada con"], ["Status", "Estado"],
@@ -120,7 +120,7 @@
     ["Visual identity", "Identidad visual"],
     ["Letter tiles are the core of the interface. A strong violet carries the brand, amber marks the letter in play, and the rest of the palette stays quiet so the clue comes first.", "Las casillas de letras son el centro de la interfaz. Un violeta intenso lleva la marca, el ámbar señala la letra en juego y el resto de la paleta se mantiene en calma para que el enunciado sea lo primero."],
     ["Violet", "Violeta"], ["Amber", "Ámbar"], ["Ink", "Tinta"], ["Paper", "Papel"], ["Titles", "Títulos"], ["Text", "Texto"],
-    ["Letters and labels", "Letras y etiquetas"], ["For iPhone and iPad, in Spanish.", "Para iPhone y iPad, en español."],
+    ["Letters and labels", "Letras y etiquetas"], ["For iPhone and iPad.", "Para iPhone y iPad."],
     ["← Back to App Development", "← Volver a Desarrollo de apps"],
     // Privacy policy (final text, Spanish original)
     ["Criptika privacy policy","Política de privacidad de Criptika"],
