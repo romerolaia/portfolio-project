@@ -385,7 +385,7 @@ class Component extends DCLogic {
           const ang = Math.random() * Math.PI * 2, d = 120 + Math.random() * Math.max(W, H) * 0.55;
           pts.push({ tx: x, ty: y, sx: x + Math.cos(ang) * d, sy: y + Math.sin(ang) * d * 0.6,
             c: 'rgb(' + data[i] + ',' + data[i + 1] + ',' + data[i + 2] + ')',
-            delay: (x / W) * 500 + Math.random() * 350, dur: 750 + Math.random() * 450 });
+            delay: (x / W) * 300 + Math.random() * 200, dur: 500 + Math.random() * 300 });
         }
       }
     }
@@ -395,7 +395,9 @@ class Component extends DCLogic {
     const ease = (p) => 1 - Math.pow(1 - p, 3);
     const inOut = (p) => p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
     const assemble = Math.max(...pts.map((p) => p.delay + p.dur));
-    const SHARP = 1100;
+    const SHARP = 650;
+    // Safety net: show the title even if the animation is paused (e.g. background tab)
+    this._titleT = setTimeout(reveal, assemble + SHARP + 400);
     const drawPixels = (t, alpha) => {
       const sz = cell - 0.6;
       for (const p of pts) {
@@ -449,8 +451,12 @@ class Component extends DCLogic {
       this._vidIO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { warm(); this._vidIO.disconnect(); } }, { rootMargin: '800px 0px' });
       this._vidIO.observe(work);
     } else warm();
-    const go = () => setTimeout(() => this._pixelTitle(), 60);
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(go); else go();
+    let started = false;
+    const go = () => { if (started) return; started = true; setTimeout(() => {
+      try { this._pixelTitle(); } catch (e) { const h = document.getElementById('wd-title'); if (h) h.style.opacity = '1'; }
+    }, 60); };
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(go);
+    setTimeout(go, 1200);
     this._runPipe = () => {
       const stages = Array.from(document.querySelectorAll('.om-stage'));
       const nodes = Array.from(document.querySelectorAll('.om-pipe-node'));
