@@ -5,7 +5,7 @@
     ["Design", "Diseño"], ["Web Development", "Desarrollo web"], ["App Development", "Desarrollo de apps"],
     ["Contact", "Contacto"], ["Work", "Proyectos"], ["About", "Sobre mí"], ["Skills", "Habilidades"], ["Process", "Proceso"],
     ["Get in touch", "Hablemos"], ["LEVEL", "NIVEL"], ["Project", "Proyecto"], ["Case study", "Caso de estudio"],
-    ["Available on the App Store", "Disponible en la App Store"], ["Available on the App Store.", "Disponible en la App Store."], ["Download on the App Store", "Descargar en la App Store"],
+    ["Available on the App Store and Google Play", "Disponible en la App Store y Google Play"], ["Available on the App Store and Google Play.", "Disponible en la App Store y Google Play."], ["Download on the App Store", "Descargar en la App Store"], ["Get it on Google Play", "Descargar en Google Play"],
     ["View project", "Ver proyecto"], ["Based in Barcelona, open to projects anywhere.", "Desde Barcelona, abierta a proyectos de cualquier lugar."],
     // Web Development
     ["Building the web", "Construyo la web"], ["I", "que"], ["design.", "diseño."],
@@ -88,31 +88,32 @@
     ["The three-moment model works for short-haul flights but flattens long-haul, where anxiety is more diffuse. I'd test a quieter ambient mode for cruise, and bring the clinical advisor into copy review earlier — the language of the sessions did more for trust than any interface decision.", "El modelo de tres momentos funciona en vuelos cortos, pero se queda corto en los largos, donde la ansiedad es más difusa. Probaría un modo ambiental más tranquilo para el crucero e incluiría antes a la asesora clínica en la revisión de los textos: el lenguaje de las sesiones hizo más por la confianza que cualquier decisión de interfaz."],
     ["Want the longer version?", "¿Quieres la versión larga?"],
     // App Development
-    ["Apps for iPhone and iPad,", "Apps para iPhone y iPad,"], ["designed end to end.", "diseñadas de principio a fin."],
-    ["I'm Laia. I create and design my own iOS apps, from the idea and the rules to every screen, built natively in Swift and SwiftUI.", "Soy Laia. Creo y diseño mis propias apps para iOS, desde la idea y las reglas hasta cada pantalla, desarrolladas de forma nativa en Swift y SwiftUI."],
-    ["View apps", "Ver apps"], ["Daily puzzle · iOS & iPadOS", "Acertijo diario · iOS y iPadOS"], ["Daily puzzle · iOS", "Acertijo diario · iOS"],
-    ["Daily cryptic clues in Spanish. One free cryptic a day or three with Premium, four kinds of hints, and stats and streaks. My own app: I created, designed and own it.", "Crípticos diarios en español. Uno gratis al día o tres con Premium, cuatro tipos de pista, y estadísticas y rachas. Es mi propia app: la he creado, diseñado y es mía."],
+    ["Apps for iOS and Android,", "Apps para iOS y Android,"], ["designed end to end.", "diseñadas de principio a fin."],
+    ["I'm Laia. I create and design my own apps for iOS and Android, from the idea and the rules to every screen, built natively for each platform.", "Soy Laia. Creo y diseño mis propias apps para iOS y Android, desde la idea y las reglas hasta cada pantalla, desarrolladas de forma nativa para cada plataforma."],
+    ["View apps", "Ver apps"], ["Daily puzzle · iOS & Android", "Acertijo diario · iOS y Android"],
+    ["Daily cryptic clues in English and Spanish. One free cryptic a day or three with Premium, four kinds of hints, and stats and streaks. My own app: I created, designed and own it.", "Crípticos diarios en español y en inglés. Uno gratis al día o tres con Premium, cuatro tipos de pista, y estadísticas y rachas. Es mi propia app: la he creado, diseñado y es mía."],
     ["Open to new app projects and select freelance work.", "Abierta a nuevos proyectos de apps y a trabajos freelance seleccionados."],
     // Criptika
     ["A cryptic", "Un críptico"], ["clue a day.", "al día."],
-    ["Criptika is a daily cryptic puzzle app for iPhone and iPad. New clues every day, the same for everyone.", "Criptika es una app de crípticos diarios para iPhone y iPad. Crípticos nuevos cada día, iguales para todo el mundo."],
+    ["Criptika is a daily cryptic puzzle app for iOS and Android, in English and Spanish. New clues every day, the same for everyone.", "Criptika es una app de crípticos diarios para iOS y Android, en español y en inglés. Crípticos nuevos cada día, iguales para todo el mundo."],
     ["Creator, designer and owner", "Creadora, diseñadora y propietaria"], ["Platform", "Plataforma"],
-    ["iPhone and iPad, iOS 17 or later", "iPhone y iPad, iOS 17 o posterior"], ["Built with", "Desarrollada con"], ["Status", "Estado"],
+    ["iOS 17 or later and Android 8 or later", "iOS 17 o posterior y Android 8 o posterior"], ["Built with", "Desarrollada con"], ["SwiftUI on iOS, Jetpack Compose on Android", "SwiftUI en iOS, Jetpack Compose en Android"], ["Status", "Estado"],
     ["What it is", "Qué es"], ["Every day, a hidden word.", "Cada día, una palabra escondida."],
     ["A cryptic clue joins a definition and a piece of wordplay that lead to the same answer. Criptika gives you one free cryptic every day and three with Premium. You type the answer letter by letter, ask for hints when you need them, and the clue is explained once it's solved.", "Un críptico une una definición y un juego de palabras que llevan a la misma respuesta. Criptika ofrece un críptico gratis cada día y tres con Premium. La respuesta se escribe letra a letra, se piden pistas cuando hacen falta y, al resolverlo, se explica cómo funciona."],
-    ["There are no accounts and no ads. Progress, stats and streaks stay on the device.", "No hay cuentas ni anuncios. El progreso, las estadísticas y las rachas se quedan en el dispositivo."],
+    ["There are no accounts, and ads only play if you choose to watch one. Progress, stats and streaks stay on the device.", "No hay cuentas, y los anuncios solo aparecen si eliges ver uno. El progreso, las estadísticas y las rachas se quedan en el dispositivo."],
     ["My role", "Mi papel"],
     ["Criptika is my own product. I came up with the idea, designed the whole experience, from the game rules, hints and Free and Premium plans to the interface and visual identity, and I own the app.", "Criptika es mi propio producto. Tuve la idea, diseñé toda la experiencia, desde las reglas del juego, las pistas y los planes Gratis y Premium hasta la interfaz y la identidad visual, y la app es mía."],
     ["Hints", "Pistas"], ["Four kinds of help, each with a daily limit.", "Cuatro tipos de ayuda, cada uno con un límite diario."],
-    ["Three hints highlight parts of the clue; the fourth reveals a letter. Free includes one of each per day, Premium two.", "Tres pistas resaltan partes del enunciado; la cuarta revela una letra. El plan gratuito incluye una de cada al día; Premium, dos."],
+    ["Three hints highlight parts of the clue; the fourth reveals a letter. Free includes one of each per day, Premium three.", "Tres pistas resaltan partes del enunciado; la cuarta revela una letra. El plan gratuito incluye una de cada al día; Premium, tres."],
     ["Highlights the part of the clue that defines the answer.", "Resalta la parte del enunciado que define la respuesta."],
     ["Highlights the word that signals the wordplay.", "Resalta la palabra que indica el juego de palabras."],
     ["Highlights the letters or words the answer is built from.", "Resalta las letras o palabras con las que se construye la respuesta."],
+    ["Definition", "Definición"], ["Indicator", "Indicador"], ["Fodder", "Material"], ["Reveal letter", "Revelar letra"],
     ["Reveals one letter of the answer.", "Revela una letra de la respuesta."],
     ["Free and Premium", "Gratis y Premium"],
-    ["Premium is a monthly subscription through the App Store. The price comes from the App Store and isn't written into the app.", "Premium es una suscripción mensual a través de la App Store. El precio lo indica la App Store y no está escrito en la app."],
-    ["Plan", "Plan"], ["Free", "Gratis"], ["Yes", "Sí"], ["Cryptic of the day", "Críptico del día"], ["Extra cryptic", "Críptico extra"],
-    ["Exclusive cryptic", "Críptico exclusivo"], ["Hints per day", "Pistas al día"], ["1 of each", "1 de cada"], ["2 of each", "2 de cada"],
+    ["Premium is a monthly subscription through the App Store or Google Play. The price comes from each store and isn't written into the app.", "Premium es una suscripción mensual a través de la App Store o Google Play. El precio lo indica cada tienda y no está escrito en la app."],
+    ["What you get", "Qué incluye"], ["Free", "Gratis"], ["Yes", "Sí"], ["Cryptic of the day", "Críptico del día"], ["Extra cryptic", "Críptico extra"],
+    ["Exclusive cryptic", "Críptico exclusivo"], ["Hints per day", "Pistas al día"], ["1 of each", "1 de cada"], ["With an ad", "Con un anuncio"], ["3 of each", "3 de cada"],
     ["Library", "Biblioteca"], ["Last 7 days", "Últimos 7 días"], ["Complete", "Completa"],
     ["Solutions, streaks and library", "Soluciones, rachas y biblioteca"],
     ["Once a clue is solved, the app explains step by step how the answer is built. Missed one? The library lets you play it later: the last seven days on Free, by watching an ad, and every day since you installed the app with Premium.", "Al resolver un críptico, la app explica paso a paso cómo se construye la respuesta. ¿Te perdiste alguno? En la biblioteca puedes jugarlo después: los de los últimos siete días en el plan gratuito, viendo un anuncio, y los de todos los días desde que instalaste la app con Premium."],
@@ -120,7 +121,14 @@
     ["Visual identity", "Identidad visual"],
     ["Letter tiles are the core of the interface. A strong violet carries the brand, amber marks the letter in play, and the rest of the palette stays quiet so the clue comes first.", "Las casillas de letras son el centro de la interfaz. Un violeta intenso lleva la marca, el ámbar señala la letra en juego y el resto de la paleta se mantiene en calma para que el enunciado sea lo primero."],
     ["Violet", "Violeta"], ["Amber", "Ámbar"], ["Ink", "Tinta"], ["Paper", "Papel"], ["Titles", "Títulos"], ["Text", "Texto"],
-    ["Letters and labels", "Letras y etiquetas"], ["For iPhone and iPad.", "Para iPhone y iPad."],
+    ["Letters and labels", "Letras y etiquetas"], ["For iOS and Android.", "Para iOS y Android."],
+    // Screenshots: alt texts
+    ["Criptika: a new cryptic every day, home screen", "Criptika: un críptico nuevo cada día, pantalla de inicio"],
+    ["How it works: every clue hides a word", "Así se juega: cada frase esconde una palabra"],
+    ["Hints: definition, indicator, fodder and reveal letter", "Pistas: definición, indicador, material y revelar letra"],
+    ["Once solved: the answer explained step by step", "Al resolverlo: explicación paso a paso de la solución"],
+    ["Streak and library, where you can play the cryptics you missed", "Racha y biblioteca, para jugar los crípticos que te perdiste"],
+    ["Criptika Premium: three cryptics every day, triple the hints and the full library", "Criptika Premium: tres crípticos cada día, el triple de pistas y biblioteca completa"],
     ["← Back to App Development", "← Volver a Desarrollo de apps"],
     // Privacy policy (final text, Spanish original)
     // Terms, support and app page · version 1.3 (7 Dec 2026)
@@ -492,6 +500,17 @@
       var lead = v.match(/^\s*/)[0], trail = v.match(/\s*$/)[0];
       n.nodeValue = lead + map[t] + trail;
     }
+    // Letter tiles spell a different word in each language (WORD / ENTR…)
+    document.querySelectorAll('.ck-tile[data-' + L + ']').forEach(function (t) {
+      var c = t.getAttribute('data-' + L);
+      if (t.textContent !== c) t.textContent = c;
+    });
+    // App screenshots exist in both languages: assets/criptika/screens/en and /es
+    document.querySelectorAll('img[src*="/criptika/screens/"]').forEach(function (img) {
+      var src = img.getAttribute('src'), next = src.replace(/\/screens\/(en|es)\//, '/screens/' + L + '/');
+      if (next !== src) img.setAttribute('src', next);
+      if (map[img.alt]) img.alt = map[img.alt];
+    });
     document.querySelectorAll('[data-set-lang]').forEach(function (b) {
       var on = b.getAttribute('data-set-lang') === L;
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -511,7 +530,7 @@
   });
   function start() {
     apply();
-    new MutationObserver(schedule).observe(document.body, { childList: true, subtree: true, characterData: true });
+    new MutationObserver(schedule).observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['src'] });
   }
   if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
 })();

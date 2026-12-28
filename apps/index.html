@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>window.__resources={"https://unpkg.com/react@18.3.1/umd/react.production.min.js":"../assets/vendor/react.production.min.js","https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js":"../assets/vendor/react-dom.production.min.js"};</script>
 <script src="../support.js"></script>
+<script src="../visitas.js"></script>
 </head>
 <body>
 <x-dc>
@@ -42,19 +43,21 @@
     </div>
   </nav>
 
-  <section style="position:relative; padding:clamp(70px,10vw,130px) clamp(20px,5vw,64px) clamp(60px,8vw,100px); max-width:1400px; margin:0 auto; box-sizing:border-box; text-align:center;">
+  <section style="position:relative; padding:64px clamp(20px,5vw,64px); max-width:1400px; margin:0 auto; min-height:calc(100vh - 97px); display:flex; align-items:center; justify-content:center; box-sizing:border-box; text-align:center;">
+    <div style="max-width:100%;">
     <div id="ad-tiles" aria-hidden="true" style="display:flex; justify-content:center; gap:8px; margin-bottom:36px;">
       <span class="ad-tile" style="width:46px; height:54px; border-radius:12px; background:oklch(0.46 0.15 262); color:#FFFFFF; font-family:'DM Mono',monospace; font-weight:500; font-size:22px; display:flex; align-items:center; justify-content:center; opacity:0; transform:translateY(10px) scale(0.9); transition:opacity 0.35s ease, transform 0.5s cubic-bezier(.34,1.56,.64,1);">A</span>
       <span class="ad-tile" style="width:46px; height:54px; border-radius:12px; background:oklch(0.46 0.15 262); color:#FFFFFF; font-family:'DM Mono',monospace; font-weight:500; font-size:22px; display:flex; align-items:center; justify-content:center; opacity:0; transform:translateY(10px) scale(0.9); transition:opacity 0.35s ease, transform 0.5s cubic-bezier(.34,1.56,.64,1);">P</span>
       <span class="ad-tile" style="width:46px; height:54px; border-radius:12px; background:#FFFFFF; border:2px solid oklch(0.46 0.15 262); box-sizing:border-box; color:#161827; font-family:'DM Mono',monospace; font-weight:500; font-size:22px; display:flex; align-items:center; justify-content:center; opacity:0; transform:translateY(10px) scale(0.9); transition:opacity 0.35s ease, transform 0.5s cubic-bezier(.34,1.56,.64,1);">P</span>
       <span class="ad-tile" style="width:46px; height:54px; border-radius:12px; background:#FFFFFF; border:1.5px solid #DFE1EA; box-sizing:border-box; display:flex; align-items:center; justify-content:center; opacity:0; transform:translateY(10px) scale(0.9); transition:opacity 0.35s ease, transform 0.5s cubic-bezier(.34,1.56,.64,1);"><span style="width:2px; height:24px; background:oklch(0.46 0.15 262); animation:caretBlink 1.1s steps(1) infinite;"></span></span>
     </div>
-    <h1 style="font-family:'Merriweather',serif; font-weight:300; font-size:clamp(38px,5.6vw,78px); line-height:1.1; margin:0 auto 24px; max-width:980px; letter-spacing:-0.01em; text-wrap:balance;">Apps for iPhone and iPad, <em style="font-style:italic; font-weight:400; color:oklch(0.46 0.15 262);">designed end to end.</em></h1>
-    <p style="font-size:19px; line-height:1.7; color:#5D6075; max-width:580px; margin:0 auto 44px; text-wrap:pretty;">I'm Laia. I create and design my own iOS apps, from the idea and the rules to every screen, built natively in Swift and SwiftUI.</p>
+    <h1 style="font-family:'Merriweather',serif; font-weight:300; font-size:clamp(38px,5.6vw,78px); line-height:1.1; margin:0 auto 24px; max-width:980px; letter-spacing:-0.01em; text-wrap:balance;">Apps for iOS and Android, <em style="font-style:italic; font-weight:400; color:oklch(0.46 0.15 262);">designed end to end.</em></h1>
+    <p style="font-size:19px; line-height:1.7; color:#5D6075; max-width:580px; margin:0 auto 44px; text-wrap:pretty;">I'm Laia. I create and design my own apps for iOS and Android, from the idea and the rules to every screen, built natively for each platform.</p>
     <a href="#work" style="display:inline-flex; align-items:center; gap:10px; font-size:15px; padding:14px 28px; border:1px solid oklch(0.46 0.15 262); color:oklch(0.46 0.15 262); border-radius:100px; transition:background 0.25s ease;" style-hover="background:oklch(0.46 0.15 262 / 0.08);">View apps <span>→</span></a>
+    </div>
   </section>
 
-  <section id="work" style="position:relative; padding:40px clamp(20px,5vw,64px) clamp(90px,12vw,140px); max-width:1400px; margin:0 auto; box-sizing:border-box;">
+  <section id="work" style="position:relative; padding:60px clamp(20px,5vw,64px) clamp(90px,12vw,140px); max-width:1400px; margin:0 auto; box-sizing:border-box;">
     <div style="display:flex; align-items:baseline; justify-content:space-between; margin-bottom:48px; border-bottom:1px solid #DFE1EA; padding-bottom:24px;">
       <div style="font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:oklch(0.46 0.15 262);">Work</div>
       <div style="font-size:14px; color:#5D6075;">2026</div>
@@ -63,14 +66,14 @@
     <a href="../apps/criptika/" class="ad-card" style="display:grid; grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr); gap:clamp(28px,5vw,72px); align-items:center; background:#FFFFFF; border:1px solid #DFE1EA; border-radius:28px; padding:clamp(24px,4vw,48px); color:#161827; transition:box-shadow 0.3s ease, border-color 0.3s ease;" style-hover="box-shadow:0 24px 60px rgba(22,24,39,0.08); border-color:#CBCEDB; color:#161827;">
       <div style="min-width:0;">
         <img src="../assets/criptika/icon.png" alt="Criptika app icon" width="72" height="72" style="display:block; width:72px; height:72px; border-radius:17px; margin-bottom:28px;">
-        <div style="font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:#5D6075; margin-bottom:10px;">Daily puzzle · iOS</div>
+        <div style="font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:#5D6075; margin-bottom:10px;">Daily puzzle · iOS &amp; Android</div>
         <h3 style="font-family:'Merriweather',serif; font-weight:400; font-size:clamp(30px,3.4vw,44px); margin:0 0 16px; line-height:1.15;">Criptika</h3>
-        <p style="font-size:17px; line-height:1.65; color:#5D6075; margin:0 0 24px; max-width:460px; text-wrap:pretty;">Daily cryptic clues in Spanish. One free cryptic a day or three with Premium, four kinds of hints, and stats and streaks. My own app: I created, designed and own it.</p>
+        <p style="font-size:17px; line-height:1.65; color:#5D6075; margin:0 0 24px; max-width:460px; text-wrap:pretty;">Daily cryptic clues in English and Spanish. One free cryptic a day or three with Premium, four kinds of hints, and stats and streaks. My own app: I created, designed and own it.</p>
         <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:32px;">
           <span style="font-family:'DM Mono',monospace; font-size:12px; padding:5px 11px; border:1px solid #DFE1EA; border-radius:100px; color:#5D6075;">Swift</span>
           <span style="font-family:'DM Mono',monospace; font-size:12px; padding:5px 11px; border:1px solid #DFE1EA; border-radius:100px; color:#5D6075;">SwiftUI</span>
           <span style="font-family:'DM Mono',monospace; font-size:12px; padding:5px 11px; border:1px solid #DFE1EA; border-radius:100px; color:#5D6075;">StoreKit 2</span>
-          <span style="font-family:'DM Mono',monospace; font-size:12px; padding:5px 11px; border-radius:100px; background:#EDE9FF; color:#5B3BE8;">Available on the App Store</span>
+          <span style="font-family:'DM Mono',monospace; font-size:12px; padding:5px 11px; border-radius:100px; background:#EDE9FF; color:#5B3BE8;">Available on the App Store and Google Play</span>
         </div>
         <span class="ad-cta" style="display:inline-flex; align-items:center; gap:10px; font-size:15px; color:oklch(0.46 0.15 262); transition:gap 0.25s ease;">View project <span>→</span></span>
       </div>
@@ -132,8 +135,8 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 const SHOTS = [
-  ['01', 'Un críptico nuevo cada día'], ['02', 'Así se juega'], ['03', 'Pistas'],
-  ['04', 'Al resolverlo'], ['05', 'Racha y biblioteca'], ['06', 'Criptika Premium']
+  ['01', 'Criptika: a new cryptic every day, home screen'], ['02', 'How it works: every clue hides a word'], ['03', 'Hints: definition, indicator, fodder and reveal letter'],
+  ['04', 'Once solved: the answer explained step by step'], ['05', 'Streak and library, where you can play the cryptics you missed'], ['06', 'Criptika Premium: three cryptics every day, triple the hints and the full library']
 ];
 const VISIBLE = 3, STEPS = SHOTS.length - VISIBLE + 1;
 class Component extends DCLogic {
@@ -148,7 +151,7 @@ class Component extends DCLogic {
   renderVals() {
     const i = this.state.slide;
     return {
-      shots: SHOTS.map(([n, alt]) => ({ src: '../assets/criptika/screens/' + n + '.png', alt: 'Criptika: ' + alt })),
+      shots: SHOTS.map(([n, alt]) => ({ src: '../assets/criptika/screens/en/' + n + '.png', alt: alt })),
       track: 'translateX(calc(' + (-i) + ' * ((100% - 24px) / 3 + 12px)))',
       dots: Array.from({ length: STEPS }, (_, k) => ({
         label: 'Show screens ' + (k + 1) + ' to ' + (k + VISIBLE),
