@@ -108,6 +108,7 @@
     ["Highlights the part of the clue that defines the answer.", "Resalta la parte del enunciado que define la respuesta."],
     ["Highlights the word that signals the wordplay.", "Resalta la palabra que indica el juego de palabras."],
     ["Highlights the letters or words the answer is built from.", "Resalta las letras o palabras con las que se construye la respuesta."],
+    ["Definition", "Definición"], ["Indicator", "Indicador"], ["Fodder", "Material"], ["Reveal letter", "Revelar letra"],
     ["Reveals one letter of the answer.", "Revela una letra de la respuesta."],
     ["Free and Premium", "Gratis y Premium"],
     ["Premium is a monthly subscription through the App Store or Google Play. The price comes from each store and isn't written into the app.", "Premium es una suscripción mensual a través de la App Store o Google Play. El precio lo indica cada tienda y no está escrito en la app."],
@@ -375,6 +376,11 @@
       var lead = v.match(/^\s*/)[0], trail = v.match(/\s*$/)[0];
       n.nodeValue = lead + map[t] + trail;
     }
+    // Letter tiles spell a different word in each language (WORD / ENTR…)
+    document.querySelectorAll('.ck-tile[data-' + L + ']').forEach(function (t) {
+      var c = t.getAttribute('data-' + L);
+      if (t.textContent !== c) t.textContent = c;
+    });
     // App screenshots exist in both languages: assets/criptika/screens/en and /es
     document.querySelectorAll('img[src*="/criptika/screens/"]').forEach(function (img) {
       var src = img.getAttribute('src'), next = src.replace(/\/screens\/(en|es)\//, '/screens/' + L + '/');
