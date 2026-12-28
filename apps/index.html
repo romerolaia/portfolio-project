@@ -63,14 +63,14 @@
     <a href="../apps/criptika/" class="ad-card" style="display:grid; grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr); gap:clamp(28px,5vw,72px); align-items:center; background:#FFFFFF; border:1px solid #DFE1EA; border-radius:28px; padding:clamp(24px,4vw,48px); color:#161827; transition:box-shadow 0.3s ease, border-color 0.3s ease;" style-hover="box-shadow:0 24px 60px rgba(22,24,39,0.08); border-color:#CBCEDB; color:#161827;">
       <div style="min-width:0;">
         <img src="../assets/criptika/icon.png" alt="Criptika app icon" width="72" height="72" style="display:block; width:72px; height:72px; border-radius:17px; margin-bottom:28px;">
-        <div style="font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:#5D6075; margin-bottom:10px;">Daily puzzle · iOS</div>
+        <div style="font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:#5D6075; margin-bottom:10px;">Daily puzzle · iOS &amp; Android</div>
         <h3 style="font-family:'Merriweather',serif; font-weight:400; font-size:clamp(30px,3.4vw,44px); margin:0 0 16px; line-height:1.15;">Criptika</h3>
-        <p style="font-size:17px; line-height:1.65; color:#5D6075; margin:0 0 24px; max-width:460px; text-wrap:pretty;">Daily cryptic clues in Spanish. One free cryptic a day or three with Premium, four kinds of hints, and stats and streaks. My own app: I created, designed and own it.</p>
+        <p style="font-size:17px; line-height:1.65; color:#5D6075; margin:0 0 24px; max-width:460px; text-wrap:pretty;">Daily cryptic clues in English and Spanish. One free cryptic a day or three with Premium, four kinds of hints, and stats and streaks. My own app: I created, designed and own it.</p>
         <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:32px;">
           <span style="font-family:'DM Mono',monospace; font-size:12px; padding:5px 11px; border:1px solid #DFE1EA; border-radius:100px; color:#5D6075;">Swift</span>
           <span style="font-family:'DM Mono',monospace; font-size:12px; padding:5px 11px; border:1px solid #DFE1EA; border-radius:100px; color:#5D6075;">SwiftUI</span>
           <span style="font-family:'DM Mono',monospace; font-size:12px; padding:5px 11px; border:1px solid #DFE1EA; border-radius:100px; color:#5D6075;">StoreKit 2</span>
-          <span style="font-family:'DM Mono',monospace; font-size:12px; padding:5px 11px; border-radius:100px; background:#EDE9FF; color:#5B3BE8;">Available on the App Store</span>
+          <span style="font-family:'DM Mono',monospace; font-size:12px; padding:5px 11px; border-radius:100px; background:#EDE9FF; color:#5B3BE8;">Available on the App Store and Google Play</span>
         </div>
         <span class="ad-cta" style="display:inline-flex; align-items:center; gap:10px; font-size:15px; color:oklch(0.46 0.15 262); transition:gap 0.25s ease;">View project <span>→</span></span>
       </div>
@@ -110,8 +110,8 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 const SHOTS = [
-  ['01', 'Un críptico nuevo cada día'], ['02', 'Así se juega'], ['03', 'Pistas'],
-  ['04', 'Al resolverlo'], ['05', 'Racha y biblioteca'], ['06', 'Criptika Premium']
+  ['01', 'Criptika: a new cryptic every day, home screen'], ['02', 'How it works: every clue hides a word'], ['03', 'Hints: definition, indicator, fodder and reveal letter'],
+  ['04', 'Once solved: the answer explained step by step'], ['05', 'Streak and library, where you can play the cryptics you missed'], ['06', 'Criptika Premium: three cryptics every day, triple the hints and the full library']
 ];
 const VISIBLE = 3, STEPS = SHOTS.length - VISIBLE + 1;
 class Component extends DCLogic {
@@ -126,7 +126,7 @@ class Component extends DCLogic {
   renderVals() {
     const i = this.state.slide;
     return {
-      shots: SHOTS.map(([n, alt]) => ({ src: '../assets/criptika/screens/' + n + '.png', alt: 'Criptika: ' + alt })),
+      shots: SHOTS.map(([n, alt]) => ({ src: '../assets/criptika/screens/en/' + n + '.png', alt: alt })),
       track: 'translateX(calc(' + (-i) + ' * ((100% - 24px) / 3 + 12px)))',
       dots: Array.from({ length: STEPS }, (_, k) => ({
         label: 'Show screens ' + (k + 1) + ' to ' + (k + VISIBLE),
