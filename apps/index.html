@@ -105,11 +105,18 @@
         </div>
         <span class="ad-cta" style="display:inline-flex; align-items:center; gap:10px; font-size:15px; color:oklch(0.46 0.15 262); transition:gap 0.25s ease;">View project <span>→</span></span>
       </div>
-      <div class="ad-media" style="min-width:0; border-radius:20px; background:#FFDCC0; padding:clamp(20px,3vw,36px); box-sizing:border-box; overflow:hidden;">
-        <div style="display:flex; gap:12px;">
-          <img src="../assets/rian-tales/screens/01.jpg" alt="Rian Tales: pantalla de inicio" loading="lazy" decoding="async" draggable="false" style="flex:0 0 calc((100% - 24px) / 3); width:calc((100% - 24px) / 3); height:auto; aspect-ratio:720/1565; border-radius:14px; box-shadow:0 10px 26px rgba(29,27,24,0.16); display:block;">
-          <img src="../assets/rian-tales/screens/04.jpg" alt="Rian Tales: una palabra con su significado" loading="lazy" decoding="async" draggable="false" style="flex:0 0 calc((100% - 24px) / 3); width:calc((100% - 24px) / 3); height:auto; aspect-ratio:720/1565; border-radius:14px; box-shadow:0 10px 26px rgba(29,27,24,0.16); display:block;">
-          <img src="../assets/rian-tales/screens/03.jpg" alt="Rian Tales: una historia con su ilustración" loading="lazy" decoding="async" draggable="false" style="flex:0 0 calc((100% - 24px) / 3); width:calc((100% - 24px) / 3); height:auto; aspect-ratio:720/1565; border-radius:14px; box-shadow:0 10px 26px rgba(29,27,24,0.16); display:block;">
+      <div class="ad-media" onMouseEnter="{{ rpause }}" onMouseLeave="{{ rresume }}" style="min-width:0; border-radius:20px; background:#FFDCC0; padding:clamp(20px,3vw,36px) 0; box-sizing:border-box; overflow:hidden;">
+        <div style="padding:0 clamp(20px,3vw,36px); overflow:hidden;">
+          <div style="display:flex; gap:12px; transform:{{ rtrack }}; transition:transform 0.7s cubic-bezier(.22,1,.36,1);">
+            <sc-for list="{{ rshots }}" as="s" hint-placeholder-count="8">
+              <img src="{{ s.src }}" alt="{{ s.alt }}" loading="lazy" decoding="async" draggable="false" style="flex:0 0 calc((100% - 24px) / 3); width:calc((100% - 24px) / 3); height:auto; aspect-ratio:720/1470; border-radius:14px; box-shadow:0 10px 26px rgba(29,27,24,0.16); display:block;">
+            </sc-for>
+          </div>
+        </div>
+        <div style="display:flex; justify-content:center; gap:8px; margin-top:20px;">
+          <sc-for list="{{ rdots }}" as="d" hint-placeholder-count="6">
+            <button onClick="{{ d.go }}" aria-label="{{ d.label }}" style="width:{{ d.w }}; height:8px; border-radius:100px; border:none; padding:0; cursor:pointer; background:{{ d.bg }}; transition:width 0.3s ease, background 0.3s ease;"></button>
+          </sc-for>
         </div>
       </div>
     </a>
@@ -138,18 +145,24 @@ const SHOTS = [
   ['01', 'Criptika: a new cryptic every day, home screen'], ['02', 'How it works: every clue hides a word'], ['03', 'Hints: definition, indicator, fodder and reveal letter'],
   ['04', 'Once solved: the answer explained step by step'], ['05', 'Streak and library, where you can play the cryptics you missed'], ['06', 'Criptika Premium: three cryptics every day, triple the hints and the full library']
 ];
-const VISIBLE = 3, STEPS = SHOTS.length - VISIBLE + 1;
+const RIAN_SHOTS = [
+  ['01', 'Rian Tales home screen'], ['02', 'Library of readings by level and topic'], ['03', 'A story shown with its illustration'], ['04', 'Tap a word to see its meaning'],
+  ['05', 'The translation under each sentence'], ['06', 'Comprehension questions after reading'], ['07', 'Practising saved words with cards'], ['08', 'Word-matching game']
+];
+const VISIBLE = 3, STEPS = SHOTS.length - VISIBLE + 1, RSTEPS = RIAN_SHOTS.length - VISIBLE + 1;
 class Component extends DCLogic {
-  state = { slide: 0 };
+  state = { slide: 0, rslide: 0 };
   _start() { clearInterval(this._iv); this._iv = setInterval(() => this.setState(s => ({ slide: (s.slide + 1) % STEPS })), 3200); }
+  _rstart() { clearInterval(this._riv); this._riv = setInterval(() => this.setState(s => ({ rslide: (s.rslide + 1) % RSTEPS })), 3600); }
   componentDidMount() {
     this._start();
+    this._rstart();
     const tiles = Array.from(document.querySelectorAll('.ad-tile'));
     this._t = tiles.map((t, i) => setTimeout(() => { t.style.opacity = '1'; t.style.transform = 'none'; }, 250 + i * 160));
   }
-  componentWillUnmount() { (this._t || []).forEach(clearTimeout); clearInterval(this._iv); }
+  componentWillUnmount() { (this._t || []).forEach(clearTimeout); clearInterval(this._iv); clearInterval(this._riv); }
   renderVals() {
-    const i = this.state.slide;
+    const i = this.state.slide, ri = this.state.rslide;
     return {
       shots: SHOTS.map(([n, alt]) => ({ src: '../assets/criptika/screens/en/' + n + '.png', alt: alt })),
       track: 'translateX(calc(' + (-i) + ' * ((100% - 24px) / 3 + 12px)))',
@@ -160,7 +173,17 @@ class Component extends DCLogic {
         go: e => { e.preventDefault(); e.stopPropagation(); this.setState({ slide: k }); this._start(); }
       })),
       pause: () => clearInterval(this._iv),
-      resume: () => this._start()
+      resume: () => this._start(),
+      rshots: RIAN_SHOTS.map(([n, alt]) => ({ src: '../assets/rian-tales/screens/' + n + '.jpg', alt: alt })),
+      rtrack: 'translateX(calc(' + (-ri) + ' * ((100% - 24px) / 3 + 12px)))',
+      rdots: Array.from({ length: RSTEPS }, (_, k) => ({
+        label: 'Show Rian Tales screens ' + (k + 1) + ' to ' + (k + VISIBLE),
+        w: k === ri ? '22px' : '8px',
+        bg: k === ri ? '#A5470A' : '#E7B48C',
+        go: e => { e.preventDefault(); e.stopPropagation(); this.setState({ rslide: k }); this._rstart(); }
+      })),
+      rpause: () => clearInterval(this._riv),
+      rresume: () => this._rstart()
     };
   }
 }
