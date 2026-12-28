@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>window.__resources={"https://unpkg.com/react@18.3.1/umd/react.production.min.js":"../../assets/vendor/react.production.min.js","https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js":"../../assets/vendor/react-dom.production.min.js"};</script>
+<script src="../../support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../../assets/fonts/fonts.css">
+  <style>
+    body { margin: 0; background: #FFF4EB; }
+    ::selection { background: #FFDCC0; }
+    a { color: #A5470A; text-decoration: none; }
+    a:hover { color: #7E3607; }
+    [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.8s cubic-bezier(.22,1,.36,1); }
+    [data-reveal].is-in { opacity: 1; transform: none; }
+    @media (max-width: 860px) {
+      .rt-grid { grid-template-columns: 1fr !important; }
+      .rt-split { grid-template-columns: 1fr !important; }
+      .rt-split > .rt-shot { max-width: 280px; }
+      .rt-meta { grid-template-columns: 1fr 1fr !important; }
+      .rt-feat { grid-template-columns: 1fr 1fr !important; }
+      .rt-id { grid-template-columns: 1fr 1fr !important; }
+    }
+    @media (max-width: 560px) {
+      .rt-feat { grid-template-columns: 1fr !important; }
+      .rt-head { flex-direction: column; align-items: flex-start !important; }
+      .rt-shots { grid-template-columns: 1fr 1fr !important; }
+    }
+  </style>
+  <script src="../../i18n.js"></script>
+</helmet>
+<div style="background:#FFF4EB; color:#1D1B18; font-family:'Inter',sans-serif; min-height:100vh; overflow-x:hidden;">
+
+  <nav style="position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:24px clamp(20px,5vw,64px); background:#FFF4EBE6; backdrop-filter:blur(8px); border-bottom:1px solid #EFE0D2;">
+    <a href="../../apps/" style="display:inline-flex; align-items:center; gap:10px; font-size:14px; color:#A5470A;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="M12 19l-7-7 7-7"></path></svg>
+      App Development
+    </a>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <div style="font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#8C7560;">Project</div>
+      <div data-lang-switch="" data-lang-base="en" style="display:flex; align-items:center; gap:2px; font-size:13px; letter-spacing:0.06em; color:#A5470A;"><button data-set-lang="es" aria-label="Español" style="background:none; border:none; padding:8px 5px; cursor:pointer; color:inherit; font:inherit;">ES</button><span aria-hidden="true" style="opacity:0.4;">/</span><button data-set-lang="en" aria-label="English" style="background:none; border:none; padding:8px 5px; cursor:pointer; color:inherit; font:inherit;">EN</button></div>
+    </div>
+  </nav>
+
+  <header style="padding:clamp(60px,9vw,120px) clamp(20px,5vw,64px) clamp(36px,5vw,60px); max-width:1400px; margin:0 auto; box-sizing:border-box;">
+    <div class="rt-head" style="display:flex; align-items:center; gap:24px; margin-bottom:36px;">
+      <img src="../../assets/rian-tales/icon.png" alt="Icono de la app Rian Tales" width="96" height="96" style="display:block; width:96px; height:96px; border-radius:22px; box-shadow:0 12px 32px rgba(29,27,24,0.18);">
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div style="font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:34px; letter-spacing:-0.02em; line-height:1;">Rian Tales</div>
+        <span style="align-self:flex-start; font-family:'DM Mono',monospace; font-size:12px; padding:5px 11px; border-radius:100px; background:#FFDCC0; color:#A5470A;">In development</span>
+      </div>
+    </div>
+    <div style="font-size:14px; letter-spacing:0.14em; text-transform:uppercase; color:#A5470A; margin-bottom:20px;">Language learning · iPhone</div>
+    <h1 style="font-family:'Merriweather',serif; font-weight:300; font-size:clamp(36px,5.6vw,66px); line-height:1.12; margin:0 0 28px; max-width:920px; text-wrap:pretty;">Short stories to learn languages <em style="font-style:italic; font-weight:400; color:#A5470A;">by reading.</em></h1>
+    <p style="font-size:19px; line-height:1.65; color:#8C7560; margin:0; max-width:640px; text-wrap:pretty;">Rian Tales is an iPhone app for learning Thai, Korean, English and Spanish by reading short stories.</p>
+    <div style="margin-top:28px; font-size:15px; color:#8C7560;">Coming soon to the App Store.</div>
+  </header>
+
+  <section style="padding:0 clamp(20px,5vw,64px) clamp(44px,6vw,80px); max-width:1400px; margin:0 auto; box-sizing:border-box;">
+    <div class="rt-meta" style="display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px; padding:30px 0; border-top:1px solid #EFE0D2; border-bottom:1px solid #EFE0D2;">
+      <div>
+        <div style="font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#8C7560; margin-bottom:8px;">Role</div>
+        <div style="font-size:16px; line-height:1.5;">Idea, product direction and design</div>
+      </div>
+      <div>
+        <div style="font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#8C7560; margin-bottom:8px;">Platform</div>
+        <div style="font-size:16px; line-height:1.5;">iPhone, iOS 17 or later</div>
+      </div>
+      <div>
+        <div style="font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#8C7560; margin-bottom:8px;">Built with</div>
+        <div style="font-size:16px; line-height:1.5;">SwiftUI</div>
+      </div>
+      <div>
+        <div style="font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#8C7560; margin-bottom:8px;">Status</div>
+        <div style="font-size:16px; line-height:1.5; color:#A5470A;">In development</div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 clamp(20px,5vw,64px) clamp(70px,9vw,120px); max-width:1400px; margin:0 auto; box-sizing:border-box;">
+    <div data-reveal="" style="border-radius:28px; background:#FFDCC0; padding:clamp(28px,5vw,64px) 20px; box-sizing:border-box; display:flex; justify-content:center;">
+      <div style="width:clamp(220px,26vw,320px);"><img src="../../assets/rian-tales/screens/01.jpg" alt="Rian Tales: pantalla de inicio en naranja con tres ilustraciones" loading="lazy" decoding="async" width="720" height="1565" style="display:block; width:100%; height:auto; border-radius:22px; box-shadow:0 18px 44px rgba(29,27,24,0.16);"></div>
+    </div>
+  </section>
+
+  <section style="padding:0 clamp(20px,5vw,64px) clamp(70px,9vw,120px); max-width:1400px; margin:0 auto; box-sizing:border-box;">
+    <div class="rt-grid" style="display:grid; grid-template-columns:0.45fr 1fr; gap:clamp(28px,5vw,80px);">
+      <div style="font-size:14px; letter-spacing:0.14em; text-transform:uppercase; color:#A5470A;">What it is</div>
+      <div data-reveal="" class="rt-split" style="display:grid; grid-template-columns:minmax(0,1fr) clamp(200px,22vw,280px); gap:clamp(28px,4vw,56px); align-items:start;">
+        <div style="max-width:560px;">
+        <h2 style="font-family:'Merriweather',serif; font-weight:300; font-size:clamp(26px,3.2vw,38px); line-height:1.25; margin:0 0 24px; text-wrap:pretty;">Read a story in the language you're learning.</h2>
+        <p style="font-size:17px; line-height:1.7; color:#8C7560; margin:0 0 18px; text-wrap:pretty;">Rian Tales teaches Thai, Korean, English and Spanish through short readings. Every story exists in all four languages, so you can read it in the one you're studying and look it up in one you already know.</p>
+        <p style="font-size:17px; line-height:1.7; color:#8C7560; margin:0; text-wrap:pretty;">There are no accounts, and you can read offline.</p>
+        </div>
+        <div class="rt-shot"><img src="../../assets/rian-tales/screens/03.jpg" alt="Una historia en tailandés con su ilustración" loading="lazy" decoding="async" width="720" height="1565" style="display:block; width:100%; height:auto; border-radius:22px; box-shadow:0 18px 44px rgba(29,27,24,0.16);"></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#1D1B18; color:#FFF4EB; padding:clamp(60px,9vw,120px) clamp(20px,5vw,64px);">
+    <div style="max-width:1400px; margin:0 auto;">
+      <div class="rt-grid" style="display:grid; grid-template-columns:0.45fr 1fr; gap:clamp(28px,5vw,80px); margin-bottom:48px;">
+        <div style="font-size:14px; letter-spacing:0.14em; text-transform:uppercase; color:#E8A878;">What you can do</div>
+        <div class="rt-split" style="display:grid; grid-template-columns:minmax(0,1fr) clamp(200px,22vw,280px); gap:clamp(28px,4vw,56px); align-items:center;">
+          <div style="max-width:560px;">
+          <h2 style="font-family:'Merriweather',serif; font-weight:300; font-size:clamp(26px,3.2vw,38px); line-height:1.25; margin:0 0 16px; text-wrap:pretty;">Everything happens around the text.</h2>
+          <p style="font-size:17px; line-height:1.7; color:#B8A99A; margin:0; text-wrap:pretty;">Pick a reading, follow it in the language you're learning, and reach for help only when you need it: a word, a translation, the audio.</p>
+          </div>
+          <div class="rt-shot" data-reveal=""><img src="../../assets/rian-tales/screens/04.jpg" alt="Una palabra tocada muestra su pronunciación y su significado" loading="lazy" decoding="async" width="720" height="1565" style="display:block; width:100%; height:auto; border-radius:22px; box-shadow:0 18px 44px rgba(0,0,0,0.4);"></div>
+        </div>
+      </div>
+      <div class="rt-feat" style="display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px;">
+        <div data-reveal="" style="background:#2A2723; border:1px solid #3A362F; border-radius:20px; padding:24px;">
+          <div style="font-family:'DM Mono',monospace; font-size:12px; color:#E8A878; margin-bottom:18px;">01</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:20px; margin:0 0 10px;">150 readings</h3>
+          <p style="font-size:15px; line-height:1.6; color:#B8A99A; margin:0;">Thirty per level from A1 to C1: short stories and current news, summarised with their official source.</p>
+        </div>
+        <div data-reveal="" style="background:#2A2723; border:1px solid #3A362F; border-radius:20px; padding:24px;">
+          <div style="font-family:'DM Mono',monospace; font-size:12px; color:#E8A878; margin-bottom:18px;">02</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:20px; margin:0 0 10px;">Tap a word</h3>
+          <p style="font-size:15px; line-height:1.6; color:#B8A99A; margin:0;">See its meaning in that text and, in Thai and Korean, how it's pronounced in the Latin alphabet.</p>
+        </div>
+        <div data-reveal="" style="background:#2A2723; border:1px solid #3A362F; border-radius:20px; padding:24px;">
+          <div style="font-family:'DM Mono',monospace; font-size:12px; color:#E8A878; margin-bottom:18px;">03</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:20px; margin:0 0 10px;">Translation</h3>
+          <p style="font-size:15px; line-height:1.6; color:#B8A99A; margin:0;">Show the translation under each sentence.</p>
+        </div>
+        <div data-reveal="" style="background:#2A2723; border:1px solid #3A362F; border-radius:20px; padding:24px;">
+          <div style="font-family:'DM Mono',monospace; font-size:12px; color:#E8A878; margin-bottom:18px;">04</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:20px; margin:0 0 10px;">Listen</h3>
+          <p style="font-size:15px; line-height:1.6; color:#B8A99A; margin:0;">Play the whole story, a few sentences or a single word, slowly too.</p>
+        </div>
+        <div data-reveal="" style="background:#2A2723; border:1px solid #3A362F; border-radius:20px; padding:24px;">
+          <div style="font-family:'DM Mono',monospace; font-size:12px; color:#E8A878; margin-bottom:18px;">05</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:20px; margin:0 0 10px;">Comprehension</h3>
+          <p style="font-size:15px; line-height:1.6; color:#B8A99A; margin:0;">Answer a few questions when you finish a reading.</p>
+        </div>
+        <div data-reveal="" style="background:#2A2723; border:1px solid #3A362F; border-radius:20px; padding:24px;">
+          <div style="font-family:'DM Mono',monospace; font-size:12px; color:#E8A878; margin-bottom:18px;">06</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:20px; margin:0 0 10px;">Save &amp; review</h3>
+          <p style="font-size:15px; line-height:1.6; color:#B8A99A; margin:0;">Save words and review them with flashcards on days 1, 3, 7 and 14, and with two games.</p>
+        </div>
+        <div data-reveal="" style="background:#2A2723; border:1px solid #3A362F; border-radius:20px; padding:24px;">
+          <div style="font-family:'DM Mono',monospace; font-size:12px; color:#E8A878; margin-bottom:18px;">07</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:20px; margin:0 0 10px;">Level test</h3>
+          <p style="font-size:15px; line-height:1.6; color:#B8A99A; margin:0;">Take an optional test to find your level.</p>
+        </div>
+        <div data-reveal="" style="background:#2A2723; border:1px solid #3A362F; border-radius:20px; padding:24px;">
+          <div style="font-family:'DM Mono',monospace; font-size:12px; color:#E8A878; margin-bottom:18px;">08</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:20px; margin:0 0 10px;">No account, offline</h3>
+          <p style="font-size:15px; line-height:1.6; color:#B8A99A; margin:0;">Use it without creating an account and read offline.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:clamp(70px,9vw,120px) clamp(20px,5vw,64px); max-width:1400px; margin:0 auto; box-sizing:border-box;">
+    <div class="rt-grid" style="display:grid; grid-template-columns:0.45fr 1fr; gap:clamp(28px,5vw,80px);">
+      <div style="font-size:14px; letter-spacing:0.14em; text-transform:uppercase; color:#A5470A;">Inside the app</div>
+      <div data-reveal="" style="min-width:0;">
+        <div class="rt-shots" style="display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(14px,2.5vw,24px);">
+          <figure style="margin:0;">
+            <img src="../../assets/rian-tales/screens/02.jpg" alt="Biblioteca de lecturas por nivel y tema" loading="lazy" decoding="async" width="720" height="1565" style="display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 14px 34px rgba(29,27,24,0.14);">
+            <figcaption style="font-size:13px; color:#8C7560; margin-top:10px;">Library</figcaption>
+          </figure>
+          <figure style="margin:0;">
+            <img src="../../assets/rian-tales/screens/05.jpg" alt="La historia con la traducción debajo de cada frase" loading="lazy" decoding="async" width="720" height="1565" style="display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 14px 34px rgba(29,27,24,0.14);">
+            <figcaption style="font-size:13px; color:#8C7560; margin-top:10px;">Translation</figcaption>
+          </figure>
+          <figure style="margin:0;">
+            <img src="../../assets/rian-tales/screens/06.jpg" alt="Preguntas de comprensión al terminar la lectura" loading="lazy" decoding="async" width="720" height="1565" style="display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 14px 34px rgba(29,27,24,0.14);">
+            <figcaption style="font-size:13px; color:#8C7560; margin-top:10px;">Questions</figcaption>
+          </figure>
+          <figure style="margin:0;">
+            <img src="../../assets/rian-tales/screens/07.jpg" alt="Práctica de las palabras guardadas con tarjetas" loading="lazy" decoding="async" width="720" height="1565" style="display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 14px 34px rgba(29,27,24,0.14);">
+            <figcaption style="font-size:13px; color:#8C7560; margin-top:10px;">Practice</figcaption>
+          </figure>
+        </div>
+        <div style="max-width:300px; margin-top:clamp(14px,2.5vw,24px);">
+          <figure style="margin:0;">
+            <img src="../../assets/rian-tales/screens/08.jpg" alt="Juego de relacionar palabras" loading="lazy" decoding="async" width="720" height="1565" style="display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 14px 34px rgba(29,27,24,0.14);">
+            <figcaption style="font-size:13px; color:#8C7560; margin-top:10px;">Word game</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 clamp(20px,5vw,64px) clamp(70px,9vw,120px); max-width:1400px; margin:0 auto; box-sizing:border-box;">
+    <div class="rt-grid" style="display:grid; grid-template-columns:0.45fr 1fr; gap:clamp(28px,5vw,80px);">
+      <div style="font-size:14px; letter-spacing:0.14em; text-transform:uppercase; color:#A5470A;">My role</div>
+      <div data-reveal="" style="max-width:720px;">
+        <p style="font-size:17px; line-height:1.7; color:#8C7560; margin:0; text-wrap:pretty;">The idea, the product direction and the design and content decisions are mine. I've been testing the app on my own iPhone and refining it version after version. The programming and part of the content were done with the help of artificial intelligence, and the voices are AI-generated.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#FFFFFF; border-top:1px solid #EFE0D2; border-bottom:1px solid #EFE0D2; padding:clamp(60px,9vw,120px) clamp(20px,5vw,64px);">
+    <div style="max-width:1400px; margin:0 auto;">
+      <div class="rt-grid" style="display:grid; grid-template-columns:0.45fr 1fr; gap:clamp(28px,5vw,80px);">
+        <div style="font-size:14px; letter-spacing:0.14em; text-transform:uppercase; color:#A5470A;">Design</div>
+        <div style="max-width:760px; min-width:0;">
+          <h2 style="font-family:'Merriweather',serif; font-weight:300; font-size:clamp(26px,3.2vw,38px); line-height:1.25; margin:0 0 20px; text-wrap:pretty;">White screens, one colour, the text in front.</h2>
+          <p style="font-size:17px; line-height:1.7; color:#8C7560; margin:0 0 36px; text-wrap:pretty;">White screens, a single lead colour and rounded shapes keep the focus on what matters: the reading. Every story has its own illustration, many with the look of faceted paper figures.</p>
+          <div class="rt-id" style="display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:14px; margin-bottom:36px;">
+            <div><div style="height:72px; border-radius:14px; background:#FFAE70;"></div><div style="font-size:14px; margin-top:10px;">Tangerine</div><div style="font-family:'DM Mono',monospace; font-size:12px; color:#8C7560;">#FFAE70</div></div>
+            <div><div style="height:72px; border-radius:14px; background:#FFDCC0;"></div><div style="font-size:14px; margin-top:10px;">Peach</div><div style="font-family:'DM Mono',monospace; font-size:12px; color:#8C7560;">#FFDCC0</div></div>
+            <div><div style="height:72px; border-radius:14px; background:#FFF4EB; border:1px solid #EFE0D2; box-sizing:border-box;"></div><div style="font-size:14px; margin-top:10px;">Cream</div><div style="font-family:'DM Mono',monospace; font-size:12px; color:#8C7560;">#FFF4EB</div></div>
+            <div><div style="height:72px; border-radius:14px; background:#A5470A;"></div><div style="font-size:14px; margin-top:10px;">Dark orange</div><div style="font-family:'DM Mono',monospace; font-size:12px; color:#8C7560;">#A5470A</div></div>
+            <div><div style="height:72px; border-radius:14px; background:#1D1B18;"></div><div style="font-size:14px; margin-top:10px;">Almost black</div><div style="font-family:'DM Mono',monospace; font-size:12px; color:#8C7560;">#1D1B18</div></div>
+            <div><div style="height:72px; border-radius:14px; background:#FFFFFF; border:1px solid #EFE0D2; box-sizing:border-box;"></div><div style="font-size:14px; margin-top:10px;">White</div><div style="font-family:'DM Mono',monospace; font-size:12px; color:#8C7560;">#FFFFFF</div></div>
+          </div>
+          <div style="display:grid; gap:14px; border-top:1px solid #EFE0D2; padding-top:24px; margin-bottom:40px;">
+            <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px;"><span style="font-size:22px; font-weight:500;">Avenir Next</span><span style="font-size:14px; color:#8C7560;">App typeface</span></div>
+          </div>
+          <div style="display:flex; align-items:center; gap:18px; background:#FFF4EB; border:1px solid #EFE0D2; border-radius:20px; padding:20px;">
+            <img src="../../assets/rian-tales/icon.png" alt="Icono de la app Rian Tales" width="64" height="64" style="display:block; width:64px; height:64px; border-radius:15px; flex-shrink:0;">
+            <p style="font-size:15px; line-height:1.6; color:#8C7560; margin:0;">The icon brings together three cards: a Thai letter, an East Asian character, and a story with a cat under the moon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:clamp(70px,9vw,120px) clamp(20px,5vw,64px); max-width:1400px; margin:0 auto; box-sizing:border-box;">
+    <div class="rt-grid" style="display:grid; grid-template-columns:0.45fr 1fr; gap:clamp(28px,5vw,80px);">
+      <div style="font-size:14px; letter-spacing:0.14em; text-transform:uppercase; color:#A5470A;">Illustrations</div>
+      <div data-reveal="" style="min-width:0;">
+        <div class="rt-feat" style="display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(14px,2vw,20px);">
+          <img src="../../assets/rian-tales/ilustraciones/moon-lift.jpg" alt="Ilustración de una historia: un ascensor hacia la luna" loading="lazy" decoding="async" width="1000" height="557" style="display:block; width:100%; height:auto; border-radius:16px; box-shadow:0 10px 26px rgba(29,27,24,0.12);">
+          <img src="../../assets/rian-tales/ilustraciones/cat-box.jpg" alt="Ilustración de una historia: un gato en una caja" loading="lazy" decoding="async" width="1000" height="557" style="display:block; width:100%; height:auto; border-radius:16px; box-shadow:0 10px 26px rgba(29,27,24,0.12);">
+          <img src="../../assets/rian-tales/ilustraciones/kitchen-dragon.jpg" alt="Ilustración de una historia: un dragón en una cocina" loading="lazy" decoding="async" width="1000" height="557" style="display:block; width:100%; height:auto; border-radius:16px; box-shadow:0 10px 26px rgba(29,27,24,0.12);">
+          <img src="../../assets/rian-tales/ilustraciones/rabbit-carrot.jpg" alt="Ilustración de una historia: un conejo y una zanahoria" loading="lazy" decoding="async" width="1000" height="557" style="display:block; width:100%; height:auto; border-radius:16px; box-shadow:0 10px 26px rgba(29,27,24,0.12);">
+          <img src="../../assets/rian-tales/ilustraciones/snail-leaf.jpg" alt="Ilustración de una historia: un caracol sobre una hoja" loading="lazy" decoding="async" width="1000" height="557" style="display:block; width:100%; height:auto; border-radius:16px; box-shadow:0 10px 26px rgba(29,27,24,0.12);">
+          <img src="../../assets/rian-tales/ilustraciones/applause-machine.jpg" alt="Ilustración de una historia: una máquina de aplausos" loading="lazy" decoding="async" width="1000" height="557" style="display:block; width:100%; height:auto; border-radius:16px; box-shadow:0 10px 26px rgba(29,27,24,0.12);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#1D1B18; color:#FFF4EB; padding:clamp(60px,10vw,120px) clamp(20px,5vw,64px);">
+    <div style="max-width:900px; margin:0 auto; text-align:center;">
+      <img src="../../assets/rian-tales/icon.png" alt="" width="64" height="64" style="display:block; width:64px; height:64px; border-radius:15px; margin:0 auto 28px;">
+      <h2 style="font-family:'Merriweather',serif; font-weight:300; font-size:clamp(28px,4vw,44px); margin:0 0 20px; line-height:1.2;">Coming soon to the App Store.</h2>
+      <p style="font-size:17px; line-height:1.6; color:#B8A99A; margin:0 0 36px;">For iPhone, iOS 17 or later.</p>
+      <a href="../../apps/" style="font-size:15px; color:#B8A99A;" style-hover="color:#FFF4EB;">← Back to App Development</a>
+    </div>
+  </section>
+
+  <footer style="padding:28px clamp(20px,5vw,64px); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px 28px; font-size:13px; color:#B8A99A; background:#1D1B18; border-top:1px solid #3A362F;">
+    <span>© 2026 Laia Romero</span>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 24px;">
+      <a href="../../apps/rian-tales/privacy/" style="color:#B8A99A;" style-hover="color:#FFF4EB;">Política de privacidad</a>
+      <a href="../../apps/rian-tales/terms/" style="color:#B8A99A;" style-hover="color:#FFF4EB;">Términos de uso</a>
+      <a href="../../apps/rian-tales/support/" style="color:#B8A99A;" style-hover="color:#FFF4EB;">Soporte y contacto</a>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const els = Array.from(document.querySelectorAll('[data-reveal]'));
+    if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('is-in')); return; }
+    this._io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('is-in');
+      this._io.unobserve(e.target);
+    }), { threshold: 0.15 });
+    els.forEach(e => this._io.observe(e));
+  }
+  componentWillUnmount() { if (this._io) this._io.disconnect(); }
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
